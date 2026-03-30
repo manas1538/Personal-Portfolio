@@ -3,12 +3,13 @@ import FloatingLines from './component/FloatingLines';
 import Header from './component/header_section/Header';
 import Hero from './component/hero_section/hero';
 import Project from './component/project_section/project';
+import Education from './component/education_section/education';
 
 
 const App = () => {
   return (
     <>
-
+      
       <div style={{ position: 'fixed', inset: 0, zIndex: -1 }}>
         <FloatingLines
           enabledWaves={["top", "middle", "bottom"]}
@@ -27,6 +28,7 @@ const App = () => {
       </div>
       
       <Project />
+      <Education />
 
     </>
   )
