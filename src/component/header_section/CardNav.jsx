@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
+import { Link } from 'react-router-dom';
 // use your own icon import if react-icons is not available
 import { GoArrowUpRight } from 'react-icons/go';
 import './CardNav.css';
@@ -172,12 +173,27 @@ const CardNav = ({
             >
               <div className="nav-card-label">{item.label}</div>
               <div className="nav-card-links">
-                {item.links?.map((lnk, i) => (
-                  <a key={`${lnk.label}-${i}`} className="nav-card-link" href={lnk.href} aria-label={lnk.ariaLabel}>
-                    <GoArrowUpRight className="nav-card-link-icon" aria-hidden="true" />
-                    {lnk.label}
-                  </a>
-                ))}
+                {item.links?.map((lnk, i) => {
+                  const isInternal = typeof lnk.href === 'string' && lnk.href.startsWith('/');
+                  return lnk.href ? (
+                    isInternal ? (
+                      <Link key={`${lnk.label}-${i}`} className="nav-card-link" to={lnk.href} aria-label={lnk.ariaLabel}>
+                        <GoArrowUpRight className="nav-card-link-icon" aria-hidden="true" />
+                        {lnk.label}
+                      </Link>
+                    ) : (
+                      <a key={`${lnk.label}-${i}`} className="nav-card-link" href={lnk.href} aria-label={lnk.ariaLabel}>
+                        <GoArrowUpRight className="nav-card-link-icon" aria-hidden="true" />
+                        {lnk.label}
+                      </a>
+                    )
+                  ) : (
+                    <span key={`${lnk.label}-${i}`} className="nav-card-link" aria-label={lnk.ariaLabel}>
+                      <GoArrowUpRight className="nav-card-link-icon" aria-hidden="true" />
+                      {lnk.label}
+                    </span>
+                  );
+                })}
               </div>
             </div>
           ))}

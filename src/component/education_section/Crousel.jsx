@@ -39,7 +39,7 @@ export default function HeroCarousel() {
   }, []);
 
   return (
-    <div className="relative w-full h-[200px] md:h-[250px] overflow-hidden rounded-2xl">
+    <div className="relative w-full  overflow-hidden rounded-2xl">
       {slides.map((slide, index) => (
         <div
           key={slide.id}

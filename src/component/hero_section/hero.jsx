@@ -56,8 +56,8 @@ const hero = () => {
 
                     <div className='sub-container flex flex-col  md:flex-row lg:flex-row items-start justify-center md:items-center md:justify-center lg:p-4 gap-3 italic mx-auto '>
 
-                        <button className='w-fit gap-2 flex justify-center items-start text-lg rounded-xl  bg-green-500 p-3 pt-2 pb-2  text-center hover:bg-green-700 cursor-pointer '> <ArrowUpRight />Contact Me</button>
-                        <button className='w-fit  gap-2 flex justify-center items-start text-lg rounded-xl bg-blue-500 p-3 pt-2 pb-2 text-center hover:bg-blue-700 cursor-pointer'> <ArrowUpRight />Download Resume</button>
+                        <a href="mailto:manaskumar1400@gmail.com"><button className='w-fit gap-2 flex justify-center items-start text-lg rounded-xl  bg-green-500 p-3 pt-2 pb-2  text-center hover:bg-green-700 cursor-pointer '> <ArrowUpRight />Contact Me</button></a>
+                        <a href="/ManasResume.pdf" download={true}><button className='w-fit  gap-2 flex justify-center items-start text-lg rounded-xl bg-blue-500 p-3 pt-2 pb-2 text-center hover:bg-blue-700 cursor-pointer'> <ArrowUpRight />Download Resume</button></a>
                     </div>
                 </div>
 
