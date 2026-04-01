@@ -168,7 +168,7 @@ const projectsCard = () => {
             {/* PROJECT - 3 */}
             <div className=' w-full h-fit mt-5 flex flex-col justify-center items-center md:flex-row lg:flex-row gap-2 p-5 bg-black/40 rounded-xl'>
 
-                <div className='w-full max-w-[280px] sm:max-w-[320px] md:max-w-[380px] aspect-square p-4 flex items-center justify-center md:mt-13 lg:mt-13' onClick={() => window.open("https://video-dn.vercel.app/", "_blank")}>
+                <div className='w-full max-w-[280px] sm:max-w-[320px] md:max-w-[380px] aspect-square p-4 flex items-center justify-center md:mt-13 lg:mt-13' onClick={() => window.open("https://manasportfolio-manas.vercel.app/", "_blank")}>
                     <TiltedCard
                         imageSrc={PortfolioHome}
                         altText="Personal Portfolio"
