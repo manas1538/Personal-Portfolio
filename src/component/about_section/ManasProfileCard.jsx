@@ -35,10 +35,11 @@ const ManasProfileCard = ({ buttonHeading="Learn More" }) => {
 
 
                     <div className='w-full h-full flex items-center justify-center
-                      flex-col  p-5  lg:gap-10 gap-5 rounded-xl'>
+                      flex-col lg:gap-10 gap-5 rounded-xl'>
 
                         <h1 className='text-5xl p-2 text-white text-center'>Frontend <span className='text-yellow-500'>Developer</span></h1>
-                        <p className='p-2 text-center text-lg text-white'>I’m a passionate Frontend Developer focused on building clean, responsive, and user-friendly web interfaces. I enjoy transforming ideas into visually appealing digital experiences that not only look good but also perform smoothly across all devices.
+
+                        <p className=' text-justify text-lg text-white'>I’m a passionate Frontend Developer focused on building clean, responsive, and user-friendly web interfaces. I enjoy transforming ideas into visually appealing digital experiences that not only look good but also perform smoothly across all devices.
 
                             I work with modern frontend technologies to create fast, accessible, and interactive applications. With a strong eye for design and attention to detail, I aim to deliver interfaces that are intuitive, engaging, and aligned with user needs.
 

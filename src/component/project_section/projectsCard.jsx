@@ -116,8 +116,8 @@ const projectsCard = () => {
                 </div>
                 <div className=' w-full h-fit flex flex-col items-start justify-center p-3 text-justify text-white'>
                     <div className='w-fit h-fit'>
-                        <h1 className='text-2xl text-center m-3'>VideoDN!</h1>
-                        <p>Developed a web-based video downloader application that enables users to download videos from online platforms by simply pasting a URL. The application processes the input link, fetches video data, and provides downloadable formats for users in a simple and user-friendly interface.</p>
+                        <h1 className='text-2xl text-center m-3'>WeatherApp</h1>
+                        <p>Developed a web-based weather application that allows users to check real-time weather conditions of any city. The application fetches live data from a weather API and displays key information such as temperature, humidity, and weather conditions in a simple and user-friendly interface.</p>
                     </div>
 
                     <div className='w-fit h-fit mt-4 '>
@@ -125,15 +125,15 @@ const projectsCard = () => {
                         <ul className='flex flex-col items-start'>
                             <li className="flex items-start gap-2">
                                 <ArrowDownRight className="w-5 h-5 shrink-0" />
-                                URL-based video downloading.
+                               Real-time weather data fetching using API.
+                            </li>
+                            <li className="flex items-start gap-2">
+                                <ArrowDownRight className="w-5 h-5 shrink-0" />
+                                Search functionality for any city worldwide.
                             </li>
                             <li className="flex items-start gap-2">
                                 <ArrowDownRight className="w-5 h-5 shrink-0" />
                                 Clean and responsive user interface.
-                            </li>
-                            <li className="flex items-start gap-2">
-                                <ArrowDownRight className="w-5 h-5 shrink-0" />
-                                Fast processing and optimized performance.
                             </li>
 
                         </ul>
@@ -191,8 +191,8 @@ const projectsCard = () => {
                 </div>
                 <div className=' w-full h-fit flex flex-col items-start justify-center p-3 text-justify text-white'>
                     <div className='w-fit h-fit'>
-                        <h1 className='text-2xl text-center m-3'>VideoDN!</h1>
-                        <p>Developed a web-based video downloader application that enables users to download videos from online platforms by simply pasting a URL. The application processes the input link, fetches video data, and provides downloadable formats for users in a simple and user-friendly interface.</p>
+                        <h1 className='text-2xl text-center m-3'>Personal Portfolio</h1>
+                        <p>Developed a modern and responsive personal portfolio website to showcase projects, skills, and professional experience. The application is built using React for dynamic component-based architecture and Tailwind CSS for efficient and scalable UI design, ensuring a smooth and engaging user experience.</p>
                     </div>
 
                     <div className='w-fit h-fit mt-4 '>
@@ -200,15 +200,15 @@ const projectsCard = () => {
                         <ul className='flex flex-col items-start'>
                             <li className="flex items-start gap-2">
                                 <ArrowDownRight className="w-5 h-5 shrink-0" />
-                                URL-based video downloading.
+                               Interactive and fully responsive design across all devices.
                             </li>
                             <li className="flex items-start gap-2">
                                 <ArrowDownRight className="w-5 h-5  shrink-0" />
-                                Clean and responsive user interface.
+                               Component-based architecture using React.
                             </li>
                             <li className="flex items-start gap-2">
                                 <ArrowDownRight className="w-5 h-5 shrink-0" />
-                                Fast processing and optimized performance.
+                               Project showcase with detailed descriptions and links.
                             </li>
 
                         </ul>
@@ -219,13 +219,13 @@ const projectsCard = () => {
                         <ul className='flex flex-col items-start gap-3'>
                             <li className="flex items-start gap-2 justify-center">
                                 <ArrowDownRight className="w-5 h-5 shrink-0" />
-                                <img src={htmlIcon} className="w-5 h-5" alt="HTML" /> HTML</li>
+                                <img src={htmlIcon} className="w-5 h-5" alt="HTML" /> React</li>
                             <li className="flex items-start gap-2 justify-center">
                                 <ArrowDownRight className="w-5 h-5 shrink-0" />
-                                <img src={cssIcon} className="w-5 h-5" alt="CSS" /> CSS</li>
-                            <li className="flex items-start gap-2 justify-center">
+                                <img src={cssIcon} className="w-5 h-5" alt="CSS" /> Tailwind CSS</li>
+                            {/* <li className="flex items-start gap-2 justify-center">
                                 <ArrowDownRight className="w-5 h-5 shrink-0" />
-                                <img src={jsIcon} className="w-4 h-4" alt="JavaScript" /> JavaScript</li>
+                                <img src={jsIcon} className="w-4 h-4" alt="JavaScript" /> JavaScript</li> */}
                             <li className="flex items-start gap-2 justify-center">
                                 <ArrowDownRight className="w-5 h-5 shrink-0" />
                                 <img src={vercelIcon} className="w-5 h-5" alt="Vercel" /> Vercel</li>
