@@ -3,6 +3,7 @@ import { useGesture } from '@use-gesture/react';
 import './DomeGallery.css';
 import manasPng from '../../assets/manas.png';
 
+
 const DEFAULT_IMAGES = [
   {
     src: manasPng,
